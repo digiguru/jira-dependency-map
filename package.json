@@ -19,8 +19,8 @@
   "author": "Adam Hall <digiguru@gmail.com> (https://www.digiguru.co.uk/)",
   "license": "MIT",
   "dependencies": {
-    "@viz-js/viz": "^3.31.0",
-    "commander": "^15.0.0",
+    "@viz-js/viz": "^3.32.0",
+    "commander": "^15.1.0",
     "graphviz": "^0.0.9",
     "yaml": "^2.9.1"
   },
